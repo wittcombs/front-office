@@ -1,5 +1,5 @@
-// Offline worker for Front Office League. Build 83f14f3da94f.
-const CACHE = 'fol-83f14f3da94f';
+// Offline worker for Front Office League. Build 07b394277288.
+const CACHE = 'fol-07b394277288';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 // A new worker takes over at once (it only decides where the next page load comes from; it never reloads one).
